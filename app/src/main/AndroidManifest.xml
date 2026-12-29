@@ -4,6 +4,7 @@
     <!-- Own-device backup of the user's own call log / SMS, only after explicit grant -->
     <uses-permission android:name="android.permission.READ_CALL_LOG" />
     <uses-permission android:name="android.permission.READ_SMS" />
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- No INTERNET permission by design: fully offline, no upload, no auto-update check -->
     <uses-permission android:name="android.permission.USE_BIOMETRIC" />
